@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #14213d, #3157a4);
+  min-height: 100vh;
+  color: #263238;
+}
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 35px #00000030;
+}
+
+.auth-card h1 {
+  text-align: center;
+  color: #203d70;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #718096;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin: 12px 0 7px;
+}
+
+input {
+  padding: 13px;
+  border: 1px solid #cbd5e0;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #3157a4;
+  border-color: transparent;
+}
+
+button {
+  background: #3157a4;
+  color: white;
+  border: none;
+  padding: 13px;
+  margin-top: 22px;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #203d70;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 20px;
+  color: #64748b;
+}
+
+.switch a {
+  color: #3157a4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  color: #d64545;
+}
+
+.navbar {
+  background: white;
+  padding: 18px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: #203d70;
+}
+
+.navbar button {
+  margin: 0;
+  padding: 10px 20px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 70px auto;
+  padding: 20px;
+}
+
+.welcome-card {
+  background: white;
+  padding: 45px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.welcome-card h1 {
+  color: #203d70;
+  margin-bottom: 15px;
+}
+
+.dashboard-info {
+  margin-top: 15px;
+  color: #64748b;
+}
+
+@media (max-width: 500px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .welcome-card {
+    padding: 30px 15px;
+  }
+}
